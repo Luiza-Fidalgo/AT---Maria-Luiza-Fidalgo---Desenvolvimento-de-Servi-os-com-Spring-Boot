@@ -1,0 +1,10 @@
+/target/
+/.idea/
+/.vscode/
+*.iml
+*.log
+/logs/
+/docs/capturas/*.png
+/docs/capturas/*.jpg
+/docs/capturas/*.jpeg
+/docs/capturas/*.webp
